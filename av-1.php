@@ -30,8 +30,28 @@
         . $this -> velocidade . " Km/h <br>";
 
         }
+
+        public function marca(){
+            $this -> marca = "Uno";
+            echo "A marca do carro é: " . $this->marca . "<br>";
+        }
+
+        public function modelo(){
+            $this -> modelo = 'Com escada';
+            echo "O modelo do seu carro é: ". $this -> modelo . "<br>";
+        }
+
+        public function ano(){
+            $this -> ano = '1988';
+            echo "O ano do seu carro é: ". $this -> ano . "<br>";
+        }
+
+        public function cor(){
+            $this -> cor = 'verde';
+            echo "A cor do seu carro é: ". $this -> cor . "<br>";
+        }
+    }
         
-    } 
 
     //  objeto
     $meuCarro = new Carro();
@@ -43,6 +63,12 @@
     $meuCarro->acelerar();
     $meuCarro->frear(); 
 
+    $meuCarro->marca();
+    $meuCarro->modelo();
+    $meuCarro->ano();
+    $meuCarro->cor();
+
+    
     
     ?>
     
